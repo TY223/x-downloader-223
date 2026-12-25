@@ -1,6 +1,8 @@
 # Cloudflare Workers と Cloudflare Access
 
-登録の少ない既存環境を優先する。Cloudflareは候補の一つ。アカウントの有無、WorkersとAccessの権限、課金や登録の要否を確認し、対象アカウントと名前を提示してから [同意](../AGENTS.md) を得る。
+登録の少ない既存環境を優先する。Cloudflareは候補の一つ。最初は [AGENTS.md](../AGENTS.md) の初回案内・利用条件への同意を行う。同意前にCloudflareアカウントの有無・アカウント名・ログイン・連携を尋ねない。
+
+初回同意後にアカウントの有無、WorkersとAccessの権限、費用や登録の要否を確認し、対象アカウントと名前を提示する。新たな連携、登録、費用、権限付与などが必要なら、その操作の承認を得てから実装する。
 
 1. 本人のWorkers・既存のルート・Accessを確認。名前の候補は `x-downloader-223`。同名のものを無断で上書きせず、他プロジェクトやアカウント全体を変更しない。
 2. [設定例](../wrangler.example.jsonc) は公開用ルートとプレビューを無効にした状態。利用できる管理画面か認証済みの公式ツールを用い、対象Workerだけに [Cloudflare Access](https://developers.cloudflare.com/workers/configuration/cloudflare-access/) を設定する。まず何のデータも含まず常に403を返す仮のWorkerを使う。実アプリはまだ置かない。
