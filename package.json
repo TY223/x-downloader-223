@@ -1,0 +1,9 @@
+{
+  "name": "x-downloader-223", "version": "0.1.0-rc.1", "private": true, "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs --check && node scripts/fixtures.mjs && node scripts/package-test.mjs",
+    "shortcut": "node scripts/shortcut.mjs"
+  }
+}

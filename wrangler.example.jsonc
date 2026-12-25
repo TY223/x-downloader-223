@@ -1,0 +1,7 @@
+{
+  "name": "x-downloader-223",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": false,
+  "preview_urls": false
+}
