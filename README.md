@@ -16,7 +16,7 @@
 
 | 入口 | 初回同意後に調べること |
 | --- | --- |
-| [Muse](deployment/muse.md) | 既存の接続で本人専用の実行先を用意できるか。必要ならCloudflare Workersを提案 |
+| [Muse](deployment/muse.md) | 既存の接続で本人専用の実行先を用意できるか。必要ならCloudflare上に本人専用サーバーを作る方法を説明し、Cloudflare WorkersとAccessを提案 |
 | [ChatGPT](deployment/chatgpt.md) | ChatGPT Sitesでサーバー処理と本人限定アクセスが使えるか |
 | [Claude（β）](deployment/claude.md) | 使える実行・配置機能を確認。通常チャットは案内のみの場合あり |
 
