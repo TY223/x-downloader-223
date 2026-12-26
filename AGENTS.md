@@ -106,11 +106,11 @@ Node.js 20以上で対象コミットのリポジトリを作業領域に取得�
 | 項目 | 対象 |
 | --- | --- |
 | パス | worker/index.js |
-| 配布コードの基準コミット | [0f01061cc080c1d9f9136013d692eb63c6c510e2](https://github.com/TY223/x-downloader-223/commit/0f01061cc080c1d9f9136013d692eb63c6c510e2)（文書更新のみのコミットでは、このコードと一致する限り利用可） |
-| 完全な基準ファイル | [worker/index.js](https://github.com/TY223/x-downloader-223/blob/0f01061cc080c1d9f9136013d692eb63c6c510e2/worker/index.js) |
-| サイズ（バイト） | 165291 |
-| Git blob SHA-1（Git のファイルオブジェクトID） | 982b72031b9fe25eafc8d3cc9137fa925e67e913 |
-| SHA-256（ファイルそのもの） | b75482d1b683eef4833ccdab9b2661028955b3c267809af18f9aa5a4bfba366f |
+| 配布コードの基準コミット | [fdfba9d05e38733d57e1627d7970fedbb51d2182](https://github.com/TY223/x-downloader-223/commit/fdfba9d05e38733d57e1627d7970fedbb51d2182)（文書更新のみのコミットでは、このコードと一致する限り利用可） |
+| 完全な基準ファイル | [worker/index.js](https://github.com/TY223/x-downloader-223/blob/fdfba9d05e38733d57e1627d7970fedbb51d2182/worker/index.js) |
+| サイズ（バイト） | 151497 |
+| Git blob SHA-1（Git のファイルオブジェクトID） | 5840d3c5e40fdf1f0c292c5f41f8204c60661a2c |
+| SHA-256（ファイルそのもの） | e6af12174341a579cfbc3aa60265917354719f8bc63e41d326cdfcec027e9052 |
 
 開発者が Worker を変更する場合、ビルドと npm test を実行し、git hash-object worker/index.js および SHA-256 計算で得た値と基準コミット・ファイルリンクを正本に反映する。基準コミットはコードを含む確定済みコミットを指し、コード変更時は配布開始前に更新する。文書だけが先に更新された場合はコードの照合値を変えない。一致確認は信頼した配布物の取り違え・欠損検出のためであり、リポジトリそのものの安全性を保証する署名ではない。利用者や導入エージェントが現場で基準値を書き換えて照合を通してはならない。
 
