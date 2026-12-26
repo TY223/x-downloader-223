@@ -26,6 +26,11 @@ for (const origin of ['https://one.example.org','https://two.example.org/']){
   assert(prompt.includes('X Downloader 223でダウンロード'));assert(prompt.includes('共有シートに表示'));
 }
 for(const bad of ['', 'http://example.org/', 'https://example.org/?secret=123','https://example.org/demo','https://user:password@example.org/'])assert.throws(()=>makePrompt(bad));
+const headerHtml=await (await worker.fetch(new Request('https://offline.test/'))).text();
+const headerIcon=await readFile(new URL('icons/header.png',root));
+assert(headerHtml.includes('<img class="logo" src="data:image/png;base64,'+headerIcon.toString('base64')+'"'));
+assert(!headerHtml.includes('__HEADER_ICON_DATA__'));
+assert(!headerHtml.includes('<span class="logo"'));
 for(const n of [180,192,512]){
   const bytes=await readFile(new URL('icons/'+n+'.png',root));
   const route=n===180?'apple-touch-icon.png':'icon-'+n+'.png';
