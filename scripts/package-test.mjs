@@ -27,6 +27,8 @@ for (const origin of ['https://one.example.org','https://two.example.org/']){
 }
 for(const bad of ['', 'http://example.org/', 'https://example.org/?secret=123','https://example.org/demo','https://user:password@example.org/'])assert.throws(()=>makePrompt(bad));
 const headerHtml=await (await worker.fetch(new Request('https://offline.test/'))).text();
+assert.match(headerHtml,/<span class="build-id">build [a-f0-9]{7}<\/span>/);
+assert(!headerHtml.includes('__BUILD_ID__'));
 const headerIcon=await readFile(new URL('icons/header.png',root));
 assert(headerHtml.includes('<img class="logo" src="data:image/png;base64,'+headerIcon.toString('base64')+'"'));
 assert(!headerHtml.includes('__HEADER_ICON_DATA__'));
